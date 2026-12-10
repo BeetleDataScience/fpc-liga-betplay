@@ -1,0 +1,19 @@
+# Datos de FBref y resultados derivados: no se publican (ver README, sección "Datos")
+data/raw/*
+data/processed/*
+data/revision/*
+!data/*/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Entornos y credenciales
+.venv/
+.env
+*.env
+
+# Editor / sistema
+.vscode/
+.DS_Store
